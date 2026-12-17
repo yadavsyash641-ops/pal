@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PalBhar - Login</title>
+    <!-- Local Bootstrap 5 CSS (Folder path apne hisaab se rakh lena) -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #d8dee3;
+            color: #222;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: #1e62d0;
+            color: #fff;
+            text-align: center;
+            padding: 24px 15px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 6px;
+        }
+
+        header p {
+            font-size: 0.92rem;
+            margin-bottom: 0;
+        }
+
+        nav {
+            background-color: #e6eaee;
+            text-align: center;
+            padding: 12px 10px;
+            border-bottom: 1px solid #cfd6dc;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #222;
+            font-weight: 600;
+            margin: 0 14px;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #1e62d0;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 15px;
+        }
+
+        section {
+            background-color: #f4f6f8;
+            width: 100%;
+            max-width: 380px;
+            padding: 26px 22px;
+            border-radius: 6px;
+            border: 1px solid #cfd6dc;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        section h2 {
+            text-align: center;
+            color: #1e62d0;
+            margin-bottom: 18px;
+            font-size: 1.4rem;
+        }
+
+        label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 9px 10px;
+            margin-bottom: 14px;
+            border: 1px solid #b8c2cc;
+            border-radius: 4px;
+            font-size: 0.92rem;
+            background-color: #fff;
+        }
+
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: #1e62d0;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #1e62d0;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 0.98rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #164ca6;
+        }
+
+        footer {
+            background-color: #2c3136;
+            color: #d1d5db;
+            text-align: center;
+            padding: 12px 10px;
+            font-size: 0.82rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>PalBhar</h1>
+        <p>1 Din Ka Kaam, PalBhar Ka Kiraya | Student Login</p>
+    </header>
+
+    <nav>
+        <a href="login.html" class="active">Login</a>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services (Packs)</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Student Login</h2>
+            <form action="index.html" method="get">
+                <label for="college">College</label>
+                <select id="college" name="college" required>
+                    <option value="">Select College</option>
+                    <option value="davv">DAVV Indore</option>
+                    <option value="holkar">Holkar College</option>
+                    <option value="ips">IPS Academy</option>
+                    <option value="medicaps">Medi-Caps</option>
+                    <option value="other">Other College</option>
+                </select>
+
+                <label for="studentId">College ID / Roll No.</label>
+                <input type="text" id="studentId" name="studentId" placeholder="Enter College ID" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter Password" required>
+
+                <button type="submit">Login</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        © 2026 PalBhar App. Developed by Yashraj Yadav | Email: yraj64481@gmail.com
+    </footer>
+
+</body>
+</html>
